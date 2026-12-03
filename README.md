@@ -6,6 +6,10 @@
 
 发布时间：2026-12-03 17:06（北京时间） · [查看此版本](https://github.com/slan1248/atom-party-releases/releases/tag/v0.2.5)
 
+[下载最新版 DMG](https://github.com/slan1248/atom-party-releases/releases/latest/download/Atom-Party.dmg) · [版本更新说明](https://github.com/slan1248/atom-party-releases/releases) · [SHA-256 校验文件](https://github.com/slan1248/atom-party-releases/releases/latest/download/Atom-Party.dmg.sha256)
+
+当前安装包适用于 Apple Silicon Mac（arm64），最低 macOS 14.0。打开 DMG 后，将 `Atom Party.app` 拖入 `Applications`。
+
 ### 本版更新
 
 - 汇集原子接力、原子灵感、新用户引导与文档改写、帮写、批注等近期能力。
@@ -14,12 +18,6 @@
 - 设置「关于」页版本号同步更新为 0.2.5。
 
 当前为 0.x 开发版本，部分交互及真实模型场景仍在持续完善。[查看历史版本与完整说明](https://github.com/slan1248/atom-party-releases/releases)。
-
-## 下载
-
-[下载最新版 DMG](https://github.com/slan1248/atom-party-releases/releases/latest/download/Atom-Party.dmg) · [版本更新说明](https://github.com/slan1248/atom-party-releases/releases) · [SHA-256 校验文件](https://github.com/slan1248/atom-party-releases/releases/latest/download/Atom-Party.dmg.sha256)
-
-当前安装包适用于 Apple Silicon Mac（arm64），最低 macOS 14.0。打开 DMG 后，将 `Atom Party.app` 拖入 `Applications`。
 
 ## 首次打开
 
