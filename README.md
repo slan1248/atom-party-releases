@@ -2,6 +2,19 @@
 
 原子派对 macOS 安装包与版本更新说明的公开发布仓库。
 
+## 最新版本：0.2.5
+
+发布时间：2026-12-03 17:06（北京时间） · [查看此版本](https://github.com/slan1248/atom-party-releases/releases/tag/v0.2.5)
+
+### 本版更新
+
+- 汇集原子接力、原子灵感、新用户引导与文档改写、帮写、批注等近期能力。
+- 改进聊天执行反馈、任务交付与失败恢复，支持工具按需加载和执行额度批准后继续。
+- 优化记忆建议布局、执行耗时标题操作，以及文件工具冲突时的等待与取消。
+- 设置「关于」页版本号同步更新为 0.2.5。
+
+当前为 0.x 开发版本，部分交互及真实模型场景仍在持续完善。[查看历史版本与完整说明](https://github.com/slan1248/atom-party-releases/releases)。
+
 ## 下载
 
 [下载最新版 DMG](https://github.com/slan1248/atom-party-releases/releases/latest/download/Atom-Party.dmg) · [版本更新说明](https://github.com/slan1248/atom-party-releases/releases) · [SHA-256 校验文件](https://github.com/slan1248/atom-party-releases/releases/latest/download/Atom-Party.dmg.sha256)
