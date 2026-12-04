@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Atom Party Updates</title>
+    <link>https://github.com/slan1248/atom-party-releases</link>
+    <description>原子派对正式版本更新</description>
+    <sparkle:bundleIdentifier>com.slan.AgentPi</sparkle:bundleIdentifier>
+    <item>
+      <title>Atom Party 0.2.6</title>
+      <link>https://github.com/slan1248/atom-party-releases/releases/tag/v0.2.6</link>
+      <pubDate>Thu, 03 Dec 2026 15:01:35 +0000</pubDate>
+      <sparkle:version>0.2.6</sparkle:version>
+      <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description sparkle:format="plain-text">聊天窗口优化：更直观地呈现思考、执行和回复状态。
+标签页优化：改善界面动效，支持恢复最近关闭的标签页。
+修复多原子对话时偶发的消息异常。</description>
+      <!-- Version baseline only: the original 0.2.6 installer predates Sparkle integration. No automatic-install enclosure is advertised. -->
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: v/qfc/QBEm4VLnZIhmhRckEsqGtfFUWIqS/sMXdGAmTuE0sdHrCz4aQ5HvZlLJbjeKkDcIKkXAhf11w3vo4PCg==
+length: 1520
+-->
