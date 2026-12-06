@@ -2,27 +2,36 @@
 
 原子派对 macOS 安装包与版本更新说明的公开发布仓库。
 
-## 最新版本：0.2.6
+## 最新版本：0.3.0
 
-发布时间：2026-12-03 23:01（北京时间）
+发布时间：2026-12-06 18:31（北京时间）
 
-[下载最新版 DMG](https://github.com/slan1248/atom-party-releases/releases/download/v0.2.6/Atom-Party-0.2.6-arm64.dmg) · [发布详情](https://github.com/slan1248/atom-party-releases/releases/tag/v0.2.6) · [SHA-256 校验文件](https://github.com/slan1248/atom-party-releases/releases/download/v0.2.6/Atom-Party-0.2.6-arm64.dmg.sha256)
+[下载最新版 DMG](https://github.com/slan1248/atom-party-releases/releases/download/v0.3.0/Atom-Party-0.3.0-arm64.dmg) · [发布详情](https://github.com/slan1248/atom-party-releases/releases/tag/v0.3.0) · [SHA-256 校验文件](https://github.com/slan1248/atom-party-releases/releases/download/v0.3.0/Atom-Party-0.3.0-arm64.dmg.sha256)
 
 当前安装包适用于 Apple Silicon Mac（arm64），最低 macOS 14.0。打开 DMG 后，将 `Atom Party.app` 拖入 `Applications`。
 
 ### 本版更新
 
-- 聊天窗口优化：更直观的呈现思考、执行和回复状态
-- 标签页优化：改善UI动效，支持恢复最近关闭的标签页
-- Bug修复：修复多原子对话时，偶发的消息异常
+- 缓存优化：优化上下文复用与增量传递，改善缓存命中，减少重复上下文带来的 Token 开销。
+- 自动更新：新增版本检查、下载与安装入口，可在设置「关于」中手动检查更新。
+- 聊天引用：支持选中消息片段添加到讨论，编辑引用留言并定位回原文。
+- 聊天体验：新增紧凑会话导航，优化新消息跟随、原子提及、深色气泡和悬浮操作。
+- 原子接力：优化事项理解与下一步行动推荐，让建议更贴合当前进展，并根据反馈及时更新。
+- 连续协作：完善长对话、任务、灵感探索与文档编辑的上下文续接、压缩和中断恢复。
+- 启动与加载：优化应用启动和首屏按需加载，减少文件列表闪烁，完善启动失败提示。
+- Bug修复：修复收件人判断、等待状态、连续文档修改及输入法焦点交接等问题。
 
 当前为 0.x 开发版本，部分交互及真实模型场景仍在持续完善。[查看历史版本](https://github.com/slan1248/atom-party-releases/releases)。
+
+## 应用内更新
+
+0.2.6 及更早的公开安装包不含更新器，需要先手动安装一次 0.3.0。从本版起，启动及约每 12 小时会检查新版；点击“立即更新”后下载、校验并安装，也可在设置「关于」中手动检查。后续版本以签名更新清单为准。
 
 ## 首次打开
 
 当前应用使用 Apple Development 签名，尚未经过 Apple 公证。首次打开如被系统拦截，请先确认安装包来自本仓库，再前往「系统设置 → 隐私与安全性 → 仍要打开」，按系统提示确认。
 
-下载完成后可将 DMG 与 SHA-256 文件放在同一目录，运行 `shasum -a 256 -c Atom-Party-0.2.6-arm64.dmg.sha256` 核对完整性。
+下载完成后可将 DMG 与 SHA-256 文件放在同一目录，运行 `shasum -a 256 -c Atom-Party-0.3.0-arm64.dmg.sha256` 核对完整性。
 
 ## 关于此仓库
 
