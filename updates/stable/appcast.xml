@@ -2,6 +2,24 @@
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
+    <item>
+      <title>Atom Party 0.3.0</title>
+      <link>https://github.com/slan1248/atom-party-releases/releases/tag/v0.3.0</link>
+      <pubDate>Sun, 06 Dec 2026 10:31:52 +0000</pubDate>
+      <sparkle:version>0.3.0</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description sparkle:format="plain-text">- 缓存优化：优化上下文复用与增量传递，改善缓存命中，减少重复上下文带来的 Token 开销。
+- 自动更新：新增版本检查、下载与安装入口，可在设置「关于」中手动检查更新。
+- 聊天引用：支持选中消息片段添加到讨论，编辑引用留言并定位回原文。
+- 聊天体验：新增紧凑会话导航，优化新消息跟随、原子提及、深色气泡和悬浮操作。
+- 原子接力：优化事项理解与下一步行动推荐，让建议更贴合当前进展，并根据反馈及时更新。
+- 连续协作：完善长对话、任务、灵感探索与文档编辑的上下文续接、压缩和中断恢复。
+- 启动与加载：优化应用启动和首屏按需加载，减少文件列表闪烁，完善启动失败提示。
+- Bug修复：修复收件人判断、等待状态、连续文档修改及输入法焦点交接等问题。</description>
+      <enclosure url="https://github.com/slan1248/atom-party-releases/releases/download/v0.3.0/Atom-Party-0.3.0-arm64.dmg" length="29907119" type="application/octet-stream" sparkle:edSignature="qrtKrUwPCFDXG1vxTyGGsjchKrnIVPa14+k4aaGE25Bsxf3cotFIxb6SRtG+OinjoBpr3N7moepUa9TjyyBXAQ=="></enclosure>
+    </item>
     <title>Atom Party Updates</title>
     <link>https://github.com/slan1248/atom-party-releases</link>
     <description>原子派对正式版本更新</description>
@@ -17,10 +35,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <description sparkle:format="plain-text">聊天窗口优化：更直观地呈现思考、执行和回复状态。
 标签页优化：改善界面动效，支持恢复最近关闭的标签页。
 修复多原子对话时偶发的消息异常。</description>
-      <!-- Version baseline only: the original 0.2.6 installer predates Sparkle integration. No automatic-install enclosure is advertised. -->
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: v/qfc/QBEm4VLnZIhmhRckEsqGtfFUWIqS/sMXdGAmTuE0sdHrCz4aQ5HvZlLJbjeKkDcIKkXAhf11w3vo4PCg==
-length: 1520
+edSignature: 2sgshfwqnrSAKn18m+iyU+ZfvDTJ3mUUyNhWyCIPtnlCozx3PBeYIICA0zweD9h0IyN0ps+NYnykd1yO9vujCw==
+length: 3117
 -->
