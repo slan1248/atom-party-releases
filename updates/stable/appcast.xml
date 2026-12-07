@@ -3,6 +3,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Atom Party 0.3.3</title>
+      <link>https://github.com/slan1248/atom-party-releases/releases/tag/v0.3.3</link>
+      <pubDate>Mon, 07 Dec 2026 17:32:54 +0000</pubDate>
+      <sparkle:version>0.3.3</sparkle:version>
+      <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description sparkle:format="plain-text">- 系统通知：支持对话新消息通知与分类开关。
+- 原子灵感：完善信息变化后的探索续接与异常恢复，减少探索中断。
+- 对话体验：优化回复前的上下文准备、聊天导航与状态提示。
+- 界面优化与修复：优化界面布局与交互细节，修复部分显示问题。</description>
+      <enclosure url="https://github.com/slan1248/atom-party-releases/releases/download/v0.3.3/Atom-Party-0.3.3-arm64.dmg" length="30290378" type="application/octet-stream" sparkle:edSignature="KgI+gJ7SsL0wUJ7kP3/j0vF2x3/uuecfO6xnC/F+VJ08TDq0smidi+Uym3SieYaPNrGR+uOUSh+egbqke89UBg=="></enclosure>
+    </item>
+    <item>
       <title>Atom Party 0.3.2</title>
       <link>https://github.com/slan1248/atom-party-releases/releases/tag/v0.3.2</link>
       <pubDate>Mon, 07 Dec 2026 06:02:09 +0000</pubDate>
@@ -63,6 +77,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ujfXQ1KvD2D3tyNyCp5Aax+xC2U+UlcwZPMuiAgKDcMQtKYPtXig1YwnS9yOSHTRQ2Z5cJbZSY/zorm0Ih2FDA==
-length: 5223
+edSignature: Lt+YcL2JrO+s7MuK21gNdFLAWMrCJxkp8dad7cP84P3NCrM/ld/Ab+ZnyWIrucayK0HLBkH4SPKJxpnjDwQbBg==
+length: 6377
 -->
