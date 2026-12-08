@@ -3,6 +3,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Atom Party 0.3.4</title>
+      <link>https://github.com/slan1248/atom-party-releases/releases/tag/v0.3.4</link>
+      <pubDate>Tue, 08 Dec 2026 08:02:18 +0000</pubDate>
+      <sparkle:version>0.3.4</sparkle:version>
+      <sparkle:shortVersionString>0.3.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description sparkle:format="plain-text">任务执行：完善中断后的继续尝试与从头重跑，优化任务恢复与确认流程。
+上下文优化：精简任务上下文，按需读取任务成果与附件，减少不必要的 Token 消耗。
+对话体验：修复聊天表单输入异常，优化表单布局。
+界面优化：任务与自动化标签页显示实际标题，优化状态提示样式。</description>
+      <enclosure url="https://atom-party-downloads.slan124.chatgpt.site/download/v0.3.4/Atom-Party-0.3.4-arm64.dmg?source=in-app-update" length="30419712" type="application/octet-stream" sparkle:edSignature="suLwmojMPwQ3ZjXXNzNqvJC4vnTcU30/VqYfYXRB1klft3BK+/hEaYuvaEwse4m6ubiJLI5fi/3hUWRuDZWwDQ=="></enclosure>
+    </item>
+    <item>
       <title>Atom Party 0.3.3</title>
       <link>https://github.com/slan1248/atom-party-releases/releases/tag/v0.3.3</link>
       <pubDate>Mon, 07 Dec 2026 17:32:54 +0000</pubDate>
@@ -77,6 +91,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: x293KEFPhbuZh/3jMwrBNwBP7XMhTW0w1LzzDo7pRh+XaV3U+lhwAmP4dHWf28jpaye2/AhGkHfK9HIheLl0BA==
-length: 6433
+edSignature: Ehnfwg6hQ8YBN4sI6hU7z0sKhxvEDDqKiYzBumXv72FFAN+uA8++6XT5eGXdmYhWfbfUM5SYDpkiuRk/rIZVAQ==
+length: 7645
 -->
