@@ -6,7 +6,7 @@
 
 发布时间：2026-12-08 01:32（北京时间）
 
-[下载最新版 DMG](https://github.com/slan1248/atom-party-releases/releases/download/v0.3.3/Atom-Party-0.3.3-arm64.dmg) · [发布详情](https://github.com/slan1248/atom-party-releases/releases/tag/v0.3.3) · [SHA-256 校验文件](https://github.com/slan1248/atom-party-releases/releases/download/v0.3.3/Atom-Party-0.3.3-arm64.dmg.sha256)
+[下载最新版 DMG](https://atom-party-downloads.slan124.chatgpt.site/download/v0.3.3/Atom-Party-0.3.3-arm64.dmg?source=website&placement=readme) · [发布详情](https://github.com/slan1248/atom-party-releases/releases/tag/v0.3.3) · [SHA-256 校验文件](https://github.com/slan1248/atom-party-releases/releases/download/v0.3.3/Atom-Party-0.3.3-arm64.dmg.sha256)
 
 当前安装包适用于 Apple Silicon Mac（arm64），最低 macOS 14.0。打开 DMG 后，将 `Atom Party.app` 拖入 `Applications`。
 
@@ -32,3 +32,5 @@
 ## 关于此仓库
 
 本仓库仅用于发布安装包、更新说明和下载指引。原子派对为闭源软件，本仓库不包含应用源码，也不授予源码或软件的开源许可。
+
+下载入口记录请求时间、版本、IP和来源；首次记录启动的范围见[统计说明](https://atom-party-downloads.slan124.chatgpt.site/privacy)。当前0.3.3安装包尚不含首次启动上报，新代码随后续版本发布。
