@@ -2,20 +2,17 @@
 
 原子派对 macOS 安装包与版本更新说明的公开发布仓库。
 
-## 最新版本：0.5.0
+## 最新版本：0.5.1
 
-发布时间：2026-12-12 01:17（北京时间）
+发布时间：2026-12-12 02:40（北京时间）
 
-[下载最新版 DMG](https://atom-party-downloads.slan124.chatgpt.site/download/v0.5.0/Atom-Party-0.5.0-arm64.dmg?source=website&placement=readme) · [发布详情](https://github.com/slan1248/atom-party-releases/releases/tag/v0.5.0) · [SHA-256 校验文件](https://github.com/slan1248/atom-party-releases/releases/download/v0.5.0/Atom-Party-0.5.0-arm64.dmg.sha256)
+[下载最新版 DMG](https://atom-party-downloads.slan124.chatgpt.site/download/v0.5.1/Atom-Party-0.5.1-arm64.dmg?source=website&placement=readme) · [发布详情](https://github.com/slan1248/atom-party-releases/releases/tag/v0.5.1) · [SHA-256 校验文件](https://github.com/slan1248/atom-party-releases/releases/download/v0.5.1/Atom-Party-0.5.1-arm64.dmg.sha256)
 
 当前安装包适用于 Apple Silicon Mac（arm64），最低 macOS 14.0。打开 DMG 后，将 `Atom Party.app` 拖入 `Applications`。
 
 ### 本版更新
 
-- 文档搜索：支持全文与标签组合搜索。
-- 文档标签：支持直接编辑标签与自动补全。
-- 链接设置：支持选择 Wiki／Markdown 链接格式及路径方式，完善文档移动后的链接维护。
-- 体验优化：优化界面交互与视觉细节，修复部分问题。
+- 性能优化：降低空闲 CPU 占用，优化聊天动画与回复渲染。
 
 当前为 0.x 开发版本，部分交互及真实模型场景仍在持续完善。[查看历史版本](https://github.com/slan1248/atom-party-releases/releases)。
 
@@ -27,7 +24,7 @@
 
 当前应用使用 Apple Development 签名，尚未经过 Apple 公证。首次打开如被系统拦截，请先确认安装包来自本仓库，再前往「系统设置 → 隐私与安全性 → 仍要打开」，按系统提示确认。
 
-下载完成后可将 DMG 与 SHA-256 文件放在同一目录，运行 `shasum -a 256 -c Atom-Party-0.5.0-arm64.dmg.sha256` 核对完整性。
+下载完成后可将 DMG 与 SHA-256 文件放在同一目录，运行 `shasum -a 256 -c Atom-Party-0.5.1-arm64.dmg.sha256` 核对完整性。
 
 ## 关于此仓库
 
