@@ -3,6 +3,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Atom Party 0.5.1</title>
+      <link>https://github.com/slan1248/atom-party-releases/releases/tag/v0.5.1</link>
+      <pubDate>Fri, 11 Dec 2026 18:40:31 +0000</pubDate>
+      <sparkle:version>0.5.1</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description sparkle:format="plain-text">性能优化：降低空闲 CPU 占用，优化聊天动画与回复渲染。</description>
+      <enclosure url="https://atom-party-downloads.slan124.chatgpt.site/download/v0.5.1/Atom-Party-0.5.1-arm64.dmg?source=in-app-update" length="31488472" type="application/octet-stream" sparkle:edSignature="ZzMHyJ29XazvulULMFIFzvw38p76jJ/7oz6tWV9VXRgjugMb5agDmfItwVHl6L6tBfiPooNZOo/NjtDCjTvVAg=="></enclosure>
+    </item>
+    <item>
       <title>Atom Party 0.5.0</title>
       <link>https://github.com/slan1248/atom-party-releases/releases/tag/v0.5.0</link>
       <pubDate>Fri, 11 Dec 2026 17:17:50 +0000</pubDate>
@@ -120,6 +131,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: z4j7j2K6n0Yd/xMkgPEyjuy9POJq92NdqVDxqC87pBib4Z0Hx0/r9M9wp89epkDqxYyk2odfu/LhOOlZkM0UBg==
-length: 10079
+edSignature: IqvyajiplKX2zgT0BVoVrPgLdcNnpokWRPPornvI4VWmiN+hJn4eFn0xm2NCtC8d8w/cdNZQmj3pRPlbopSHBQ==
+length: 10995
 -->
