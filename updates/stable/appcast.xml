@@ -3,6 +3,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Atom Party 0.5.0</title>
+      <link>https://github.com/slan1248/atom-party-releases/releases/tag/v0.5.0</link>
+      <pubDate>Fri, 11 Dec 2026 17:17:50 +0000</pubDate>
+      <sparkle:version>0.5.0</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description sparkle:format="plain-text">文档搜索：支持全文与标签组合搜索。
+文档标签：支持直接编辑标签与自动补全。
+链接设置：支持选择 Wiki／Markdown 链接格式及路径方式，完善文档移动后的链接维护。
+体验优化：优化界面交互与视觉细节，修复部分问题。</description>
+      <enclosure url="https://atom-party-downloads.slan124.chatgpt.site/download/v0.5.0/Atom-Party-0.5.0-arm64.dmg?source=in-app-update" length="31486629" type="application/octet-stream" sparkle:edSignature="XQeagJxKDwJQesM+wLZPgbxIf1aSQUhy5XEc2egxU/QpHfZDNozgil0R3bjWkLxVdyRmat9cKudhSBuTPD98Bw=="></enclosure>
+    </item>
+    <item>
       <title>Atom Party 0.4.0</title>
       <link>https://github.com/slan1248/atom-party-releases/releases/tag/v0.4.0</link>
       <pubDate>Wed, 09 Dec 2026 17:06:24 +0000</pubDate>
@@ -106,6 +120,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: cQmyGNyuCC/8FepWb+b1aTgX3Gdj8pmtU4oilB+6mJbZuMRlPLklpAKdI2Db9oWQOkyoZn/JpAmxfuWWibsTAw==
-length: 8944
+edSignature: z4j7j2K6n0Yd/xMkgPEyjuy9POJq92NdqVDxqC87pBib4Z0Hx0/r9M9wp89epkDqxYyk2odfu/LhOOlZkM0UBg==
+length: 10079
 -->
