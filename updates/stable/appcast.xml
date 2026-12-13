@@ -3,6 +3,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Atom Party 0.6.0</title>
+      <link>https://github.com/slan1248/atom-party-releases/releases/tag/v0.6.0</link>
+      <pubDate>Sun, 13 Dec 2026 17:14:46 +0000</pubDate>
+      <sparkle:version>0.6.0</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description sparkle:format="plain-text">Markdown 默认应用：设为默认打开软件，直接编辑本地文档。
+沉浸模式：新增沉浸式界面，专注阅读、写作与对话。
+图片与 PDF：支持图片、PDF 预览和 PDF 附件发送，并可引用空间内的图片与 PDF 参与对话。
+数学公式：支持文档数学公式渲染。
+性能优化：提升文档与标签页切换流畅度，优化内存占用。
+体验优化：优化目录树、空间首页及其他界面交互，完善编辑状态与撤销恢复。</description>
+      <enclosure url="https://atom-party-downloads.slan124.chatgpt.site/download/v0.6.0/Atom-Party-0.6.0-arm64.dmg?source=in-app-update" length="32882983" type="application/octet-stream" sparkle:edSignature="cEnINBu5Pnh1cOOq+kJprx2OG0VZzpLYBYLpYqlLFwev1JZ8mxWNBZJHMEGKOraDoPvahPmiA1MsQbmUbtiUDw=="></enclosure>
+    </item>
+    <item>
       <title>Atom Party 0.5.1</title>
       <link>https://github.com/slan1248/atom-party-releases/releases/tag/v0.5.1</link>
       <pubDate>Fri, 11 Dec 2026 18:40:31 +0000</pubDate>
@@ -131,6 +147,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: IqvyajiplKX2zgT0BVoVrPgLdcNnpokWRPPornvI4VWmiN+hJn4eFn0xm2NCtC8d8w/cdNZQmj3pRPlbopSHBQ==
-length: 10995
+edSignature: 4EXNyQVb83HRyzx2cjZ7qGJlkekYVFNaeRTQfrlVnMOe3JUwW3IGE2Z89GnSTor18tCCamxTnTksR/s0GnOqBw==
+length: 12337
 -->
