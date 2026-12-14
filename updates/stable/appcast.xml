@@ -3,6 +3,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Atom Party 0.7.0</title>
+      <link>https://github.com/slan1248/atom-party-releases/releases/tag/v0.7.0</link>
+      <pubDate>Mon, 14 Dec 2026 14:03:17 +0000</pubDate>
+      <sparkle:version>0.7.0</sparkle:version>
+      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description sparkle:format="plain-text">空间个性化：支持为空间和文件夹设置自定义图标，可选内置图标与 Emoji。
+对话体验：优化消息发送与回复准备速度，改善多原子消息分配及异常恢复。
+对话延续：优化历史消息与压缩摘要保留，改善长对话衔接。
+体验优化：优化空间首页、目录树和沉浸模式交互，修复历史定位等问题。</description>
+      <enclosure url="https://atom-party-downloads.slan124.chatgpt.site/download/v0.7.0/Atom-Party-0.7.0-arm64.dmg?source=in-app-update" length="32840837" type="application/octet-stream" sparkle:edSignature="JJaHH3mnPHgqGzees+aeYMKTNO+8lehRu227O7LITvpJ7nSfOVp7MBa9AMSecdaXlGWJhJDBjoKaxPwIsW+SDg=="></enclosure>
+    </item>
+    <item>
       <title>Atom Party 0.6.1</title>
       <link>https://github.com/slan1248/atom-party-releases/releases/tag/v0.6.1</link>
       <pubDate>Mon, 14 Dec 2026 06:02:23 +0000</pubDate>
@@ -160,6 +174,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0vploxEp0FtsbKfTUHmht/cWEREGsujbmYfpuRlsmXvdHV71D7xgt5vyalhQRxDgSMPpqSAqp6S8vVMt3yhYBQ==
-length: 13424
+edSignature: ypgKY2LBRaHrxjvU2LmWNthX4ZCQ9PBvZMOoaPOAjkZAVNxMg3glE/1+xFx8lBHcp9a0OCM75jx4ny8WySnACg==
+length: 14647
 -->
