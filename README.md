@@ -2,22 +2,19 @@
 
 原子派对 macOS 安装包与版本更新说明的公开发布仓库。
 
-## 最新版本：0.6.0
+## 最新版本：0.6.1
 
-发布时间：2026-12-14 01:14（北京时间）
+发布时间：2026-12-14 14:02（北京时间）
 
-[下载最新版 DMG](https://atom-party-downloads.slan124.chatgpt.site/download/v0.6.0/Atom-Party-0.6.0-arm64.dmg?source=website&placement=readme) · [发布详情](https://github.com/slan1248/atom-party-releases/releases/tag/v0.6.0) · [SHA-256 校验文件](https://github.com/slan1248/atom-party-releases/releases/download/v0.6.0/Atom-Party-0.6.0-arm64.dmg.sha256)
+[下载最新版 DMG](https://atom-party-downloads.slan124.chatgpt.site/download/v0.6.1/Atom-Party-0.6.1-arm64.dmg?source=website&placement=readme) · [发布详情](https://github.com/slan1248/atom-party-releases/releases/tag/v0.6.1) · [SHA-256 校验文件](https://github.com/slan1248/atom-party-releases/releases/download/v0.6.1/Atom-Party-0.6.1-arm64.dmg.sha256)
 
 当前安装包适用于 Apple Silicon Mac（arm64），最低 macOS 14.0。打开 DMG 后，将 `Atom Party.app` 拖入 `Applications`。
 
 ### 本版更新
 
-- Markdown 默认应用：设为默认打开软件，直接编辑本地文档。
-- 沉浸模式：新增沉浸式界面，专注阅读、写作与对话。
-- 图片与 PDF：支持图片、PDF 预览和 PDF 附件发送，并可引用空间内的图片与 PDF 参与对话。
-- 数学公式：支持文档数学公式渲染。
-- 性能优化：提升文档与标签页切换流畅度，优化内存占用。
-- 体验优化：优化目录树、空间首页及其他界面交互，完善编辑状态与撤销恢复。
+- 任务展示：优化聊天任务卡片，清晰呈现子任务依赖、执行人和最终交付。
+- 体验优化：统一按钮与快捷键提示，优化任务产出物菜单。
+- 界面修复：正式版本隐藏“开发”菜单及调试入口。
 
 当前为 0.x 开发版本，部分交互及真实模型场景仍在持续完善。[查看历史版本](https://github.com/slan1248/atom-party-releases/releases)。
 
@@ -29,7 +26,7 @@
 
 当前应用使用 Apple Development 签名，尚未经过 Apple 公证。首次打开如被系统拦截，请先确认安装包来自本仓库，再前往「系统设置 → 隐私与安全性 → 仍要打开」，按系统提示确认。
 
-下载完成后可将 DMG 与 SHA-256 文件放在同一目录，运行 `shasum -a 256 -c Atom-Party-0.6.0-arm64.dmg.sha256` 核对完整性。
+下载完成后可将 DMG 与 SHA-256 文件放在同一目录，运行 `shasum -a 256 -c Atom-Party-0.6.1-arm64.dmg.sha256` 核对完整性。
 
 ## 关于此仓库
 
